@@ -180,6 +180,7 @@ A community curated list of projects, tutorials, demos, and resources within the
 
 - [AI Inference Tester](https://livepeer-test-broadcaster.ad-astra.video/inference) - Obtain AI inference statistics for your Livepeer orchestrator.
 - [Livepeer AI Dune Dashboard](https://dune.com/rickstaa/livepeer-ai) - Dune dashboard on Livepeer AI protocol state.
+- [Inference Watch](https://inference.watch/?p=livepeer) - Independent live telemetry dashboard tracking Livepeer AI protocol fees, ETH fee-share accrual, and verifiability metrics alongside 50+ peer decentralized AI networks.
 
 ## General Livepeer Education
 
